@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二维关系可视化工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>二维关系可视化工具</h1>
+        
+        <div class="input-section">
+            <div class="instructions">
+                <p><strong>工具介绍：</strong>本工具可以用来可视化具有2个维度的关系图，如函数流程与调用关系图、家庭直系与旁系关系图等。</p>
+                <p><strong>使用说明：</strong></p>
+                <ul>
+                    <li><code>A=&gt;B</code> 表示竖直维度关系</li>
+                    <li><code>A-&gt;B</code> 表示水平维度关系</li>
+                    <li>支持级联，如 <code>A-&gt;B=&gt;C</code> 表示B是A的水平关系，C是B的竖直关系</li>
+                    <li>支持多行输入，可同时表示多组关系</li>
+                    <li>输入完成后，点击预览按钮查看可视化效果</li>
+                </ul>
+            </div>
+            <label for="treeCode">输入关系代码：</label>
+            <textarea id="treeCode" rows="8" class="placeholder-text">玄烨=&gt;胤禔-&gt;胤礽-&gt;胤禛-&gt;胤禩-&gt;胤祥
+胤禛=&gt;弘时-&gt;弘历
+胤祥=&gt;弘昌
+弘历=&gt;永琪-&gt;颙琰
+颙琰=&gt;旻宁</textarea>
+            <button id="previewBtn" class="btn">预览</button>
+            <div id="errorMsg" class="error-message"></div>
+        </div>
+        
+        <div class="output-section">
+            <canvas id="treeCanvas"></canvas>
+        </div>
+    </div>
+    
+    <script src="tree.js"></script>
+</body>
+</html>

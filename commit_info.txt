@@ -1,0 +1,26 @@
+# Git Commit Information (由于网络限制无法直接使用git命令)
+
+## Commit Date: 2025-09-13
+## Author: LTree Team
+
+## Changes Summary:
+
+### 1. 优化树布局算法，使其更紧凑
+- 将水平间距 HORIZONTAL_GAP 从 150 减小到 90
+- 将垂直间距 VERTICAL_GAP 从 100 减小到 80
+- 将树之间的间距 TREE_GAP 从 200 减小到 150
+
+### 2. 改进节点重叠检测和解决逻辑
+- 在 checkAndResolveOverlaps 函数中引入 minSpacing = gap * 0.6
+- 修改重叠检测条件为 leftSubtreeBounds.maxX > rightSubtreeBounds.minX - minSpacing
+- 调整重叠计算和右子树移动距离的逻辑
+
+### 3. 其他优化
+- 确保在减小间距的同时保持节点不重叠
+- 提高了复杂树结构的布局紧凑性和可读性
+
+## Modified Files:
+- tree.js
+
+## Purpose of Changes:
+使树形图布局更加紧凑，提高空间利用率，同时保持节点间的清晰可见性，提升用户体验。
