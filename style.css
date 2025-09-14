@@ -5,6 +5,24 @@
     box-sizing: border-box;
 }
 
+.language-switcher {
+    text-align: right;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.language-switcher a {
+    color: #3498db;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.language-switcher a:hover {
+    background-color: #f8f9fa;
+}
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;

@@ -15,24 +15,6 @@ window.addEventListener('DOMContentLoaded', function() {
         previewTree();
     });
     
-    // 添加点击事件，点击输入框后自动清除默认内容
-    let isDefaultContent = true;
-    treeCodeInput.addEventListener('click', function() {
-        if (isDefaultContent) {
-            this.value = '';
-            this.classList.remove('placeholder-text');
-            isDefaultContent = false;
-        }
-    });
-    
-    // 添加输入事件，用户输入后标记为非默认内容
-    treeCodeInput.addEventListener('input', function() {
-        if (this.value.trim() !== '') {
-            isDefaultContent = false;
-            this.classList.remove('placeholder-text');
-        }
-    });
-    
     // 预览关系图的函数
     function previewTree() {
         const code = treeCodeInput.value.trim();
